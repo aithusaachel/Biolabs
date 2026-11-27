@@ -1,0 +1,12 @@
+>global_A synthetic_GAT
+GAT
+>global_B synthetic_GT
+GT
+>local_A synthetic_TAC
+TAC
+>local_B synthetic_GAC
+GAC
+>motif_A synthetic_longer_query
+TTACGTAA
+>motif_B synthetic_longer_target
+GGACGTCC

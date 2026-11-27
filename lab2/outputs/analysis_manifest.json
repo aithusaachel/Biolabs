@@ -1,0 +1,23 @@
+{
+  "data_note": "synthetic teaching data",
+  "inputs": {
+    "aligned_pairs.fasta": "3606e3aa380959090ab536c7dec5dae657a9c41305b792797bf372606ae83a90",
+    "noisy_pairs.fasta": "261cccbbce58d1b51f7cabde64a1113f2865a923294cd359cadc01dfa3d6b0e0"
+  },
+  "software": {
+    "python": "3.14.3",
+    "biopython": "1.88"
+  },
+  "date_utc": "2026-11-26T23:59:07.120560+00:00",
+  "algorithms": [
+    "Needleman-Wunsch (global)",
+    "Smith-Waterman (local)",
+    "Bio.Align.PairwiseAligner"
+  ],
+  "scoring": {
+    "match": 2,
+    "mismatch": -1,
+    "gap_linear": -2,
+    "tie_priority": "diagonal, up, left"
+  }
+}

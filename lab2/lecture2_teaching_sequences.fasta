@@ -1,0 +1,8 @@
+>toy_A synthetic control DNA sequence
+ATGGCTGACTAA
+>toy_B synthetic sequence with ambiguous base
+ATGGCTGACTAN
+>toy_B synthetic duplicate identifier containing invalid symbol
+ATGGCTZACTAA
+>toy_C synthetic GC demonstration
+ACGTNNGGCC

@@ -1,0 +1,8 @@
+>qc_A synthetic_valid
+GATTACA
+>qc_A synthetic_duplicate_identifier
+GATTACG
+>qc_C synthetic_ambiguous
+GATNACA
+>qc_D synthetic_invalid_symbol
+GATXACA
